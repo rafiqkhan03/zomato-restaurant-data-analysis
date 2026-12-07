@@ -1,0 +1,20 @@
+## Dataset
+
+The dataset used in this project is a cleaned Zomato restaurant dataset hosted on GitHub.
+
+- **Format:** CSV
+- **Source:** [Zomato Cleaned Dataset](https://raw.githubusercontent.com/sam6cyber/Datasets/refs/heads/main/zomato_cleaned_data.csv)
+
+### Load the Dataset
+
+```python
+import pandas as pd
+
+url = "https://raw.githubusercontent.com/sam6cyber/Datasets/refs/heads/main/zomato_cleaned_data.csv"
+
+df = pd.read_csv(url)
+
+df.head()
+```
+
+**Note:** The dataset is hosted externally and is not included in this repository.
